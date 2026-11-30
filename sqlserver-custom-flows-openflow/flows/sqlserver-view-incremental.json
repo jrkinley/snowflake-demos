@@ -18,7 +18,7 @@
         "comments": "",
         "position": {
           "x": 0.0,
-          "y": 440.0
+          "y": 560.0
         },
         "type": "com.snowflake.openflow.runtime.processors.snowpipe.streaming.PublishSnowpipeStreaming",
         "bundle": {
@@ -265,8 +265,8 @@
         "name": "Set Failure Reason RECORD_UPDATE_FAILED",
         "comments": "",
         "position": {
-          "x": 450.0,
-          "y": 660.0
+          "x": 640.0,
+          "y": 280.0
         },
         "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
         "bundle": {
@@ -342,8 +342,8 @@
         "name": "Set Failure Reason SNOWPIPE2_UPLOAD_FAILED",
         "comments": "",
         "position": {
-          "x": 830.0,
-          "y": 660.0
+          "x": 640.0,
+          "y": 464.0
         },
         "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
         "bundle": {
@@ -420,7 +420,7 @@
         "comments": "",
         "position": {
           "x": 0.0,
-          "y": 220.0
+          "y": 280.0
         },
         "type": "org.apache.nifi.processors.standard.UpdateRecord",
         "bundle": {
@@ -701,8 +701,8 @@
         "name": "Set Failure Reason INVALID_ROWS",
         "comments": "",
         "position": {
-          "x": 1210.0,
-          "y": 660.0
+          "x": 640.0,
+          "y": 656.0
         },
         "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
         "bundle": {
@@ -795,7 +795,7 @@
           "comments": "",
           "instanceIdentifier": "1aa8b71f-efa8-3f16-8132-03db042c8793"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "success"
@@ -804,7 +804,12 @@
         "backPressureDataSizeThreshold": "1 GB",
         "flowFileExpiration": "0 sec",
         "prioritizers": [],
-        "bends": [],
+        "bends": [
+          {
+            "x": 1112.0,
+            "y": 344.0
+          }
+        ],
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
@@ -829,7 +834,7 @@
           "comments": "",
           "instanceIdentifier": "1aa8b71f-efa8-3f16-8132-03db042c8793"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "success"
@@ -838,7 +843,12 @@
         "backPressureDataSizeThreshold": "1 GB",
         "flowFileExpiration": "0 sec",
         "prioritizers": [],
-        "bends": [],
+        "bends": [
+          {
+            "x": 1112.0,
+            "y": 528.0
+          }
+        ],
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
@@ -863,7 +873,7 @@
           "comments": "",
           "instanceIdentifier": "6ebf0fcd-5959-3189-9280-ac3272fbab83"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "success"
@@ -897,7 +907,7 @@
           "comments": "",
           "instanceIdentifier": "05911004-4866-3b64-8973-c815bd9e6c8d"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "failure"
@@ -931,7 +941,7 @@
           "comments": "",
           "instanceIdentifier": "b87f60ce-86b2-3969-96b2-30e28ce7b576"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "success"
@@ -965,7 +975,7 @@
           "comments": "",
           "instanceIdentifier": "536b6a46-9000-3374-8c76-8b11947280b2"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "invalid"
@@ -974,7 +984,12 @@
         "backPressureDataSizeThreshold": "1 GB",
         "flowFileExpiration": "0 sec",
         "prioritizers": [],
-        "bends": [],
+        "bends": [
+          {
+            "x": 496.0,
+            "y": 720.0
+          }
+        ],
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
@@ -999,7 +1014,7 @@
           "comments": "",
           "instanceIdentifier": "1aa8b71f-efa8-3f16-8132-03db042c8793"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "success"
@@ -1008,7 +1023,12 @@
         "backPressureDataSizeThreshold": "1 GB",
         "flowFileExpiration": "0 sec",
         "prioritizers": [],
-        "bends": [],
+        "bends": [
+          {
+            "x": 1112.0,
+            "y": 720.0
+          }
+        ],
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
@@ -1033,7 +1053,7 @@
           "comments": "",
           "instanceIdentifier": "0a929d72-4453-3933-99e2-97facaae6f01"
         },
-        "labelIndex": 1,
+        "labelIndex": 0,
         "zIndex": 0,
         "selectedRelationships": [
           "failure"
@@ -1042,21 +1062,78 @@
         "backPressureDataSizeThreshold": "1 GB",
         "flowFileExpiration": "0 sec",
         "prioritizers": [],
-        "bends": [],
+        "bends": [
+          {
+            "x": 496.0,
+            "y": 528.0
+          }
+        ],
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
         "groupIdentifier": "4a08c776-85dc-3c53-9158-9fd51bf8be58"
       }
     ],
-    "labels": [],
+    "labels": [
+      {
+        "identifier": "4ae81eb5-eccd-5d91-a9b8-1bc2704d73a7",
+        "label": "sqlserver-view-incremental\n\nLoads a SQL Server view into Snowflake, fetching only the rows that changed since the last run. Fetch Changed Rows reads the view named in Source Object and remembers the highest Watermark Column value it has seen. Rows land append-only in Destination Table, and a Dynamic Table in Snowflake keeps the latest version of each row.\n\nTo repoint it, change Source Object, Watermark Column and Destination Table in View Ingestion Parameters. The connection lives in the shared SQLServer Source and Snowflake Destination contexts. Hard deletes aren't picked up; a soft delete flag in the view is.",
+        "position": {
+          "x": -40.0,
+          "y": -440.0
+        },
+        "width": 1616.0,
+        "height": 232.0,
+        "style": {
+          "background-color": "#DCE7F5",
+          "font-size": "14px"
+        },
+        "zIndex": 0,
+        "componentType": "LABEL",
+        "groupIdentifier": "4a08c776-85dc-3c53-9158-9fd51bf8be58"
+      },
+      {
+        "identifier": "fba96bf9-ad55-553b-9e06-02831a77d24f",
+        "label": "Main path: fetch changed rows, add the _SNOWFLAKE_ metadata columns, then stream them to Snowflake. The upload only routes to success once Snowflake has committed the rows.",
+        "position": {
+          "x": -40.0,
+          "y": -168.0
+        },
+        "width": 432.0,
+        "height": 896.0,
+        "style": {
+          "background-color": "#E3F1E4",
+          "font-size": "12px"
+        },
+        "zIndex": 0,
+        "componentType": "LABEL",
+        "groupIdentifier": "4a08c776-85dc-3c53-9158-9fd51bf8be58"
+      },
+      {
+        "identifier": "fa080bca-a4da-53dc-ba54-f026db62a733",
+        "label": "Failure path: every failure or invalid relationship sets a failure.reason attribute, then waits in the funnel for you to inspect. Nothing is auto-terminated. Source read errors appear as bulletins on Fetch Changed Rows.",
+        "position": {
+          "x": 600.0,
+          "y": 112.0
+        },
+        "width": 976.0,
+        "height": 712.0,
+        "style": {
+          "background-color": "#F9E1DE",
+          "font-size": "12px"
+        },
+        "zIndex": 0,
+        "componentType": "LABEL",
+        "groupIdentifier": "4a08c776-85dc-3c53-9158-9fd51bf8be58"
+      }
+    ],
     "funnels": [
       {
         "identifier": "d169fea1-afaa-3c37-849c-da10c5a0a1f4",
         "instanceIdentifier": "1aa8b71f-efa8-3f16-8132-03db042c8793",
         "position": {
-          "x": 900.0,
-          "y": 900.0
+          "x": 1488.0,
+          "y": 504.0
         },
         "componentType": "FUNNEL",
         "groupIdentifier": "4a08c776-85dc-3c53-9158-9fd51bf8be58"
