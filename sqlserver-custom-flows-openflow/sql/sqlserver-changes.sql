@@ -1,59 +1,62 @@
 -- =============================================================================
 -- SQL Server custom flows for Openflow: source changes
--- Run one section at a time after the flows have done their first load, then
--- check Snowflake (see README). Each UPDATE moves modified_at, which is what
--- the incremental flows watch.
+-- Run after the flows have done their first load, then check Snowflake (see
+-- README). Each UPDATE moves modified_at, which is what the incremental flows
+-- watch. Keys come from the TPC-H subset loaded by sql/tpch-data.sql.
 -- =============================================================================
-USE SALES_DEMO;
+USE TPCH_DEMO;
 GO
 
 -- -----------------------------------------------------------------------------
 -- Join flow
 -- -----------------------------------------------------------------------------
--- A new order
-INSERT INTO sales.orders (order_id, customer_id, order_status, amount)
-VALUES (105, 2, 'NEW', 410.00);
+-- A new order for customer 2
+INSERT INTO tpch.orders (order_key, cust_key, order_status, total_price, order_date, order_priority)
+VALUES (9000001, 2, 'O', 1234.56, '1998-08-01', N'1-URGENT');
 
 -- An order update
-UPDATE sales.orders
-SET order_status = 'SHIPPED', modified_at = SYSUTCDATETIME()
-WHERE order_id = 101;
+UPDATE tpch.orders
+SET order_status = 'F', modified_at = SYSUTCDATETIME()
+WHERE order_key = 579908;
 
--- A customer-only update: no order row changes, but orders 101 and 102
--- must reach Snowflake with the new name
-UPDATE sales.customers
-SET customer_name = 'Northwind Traders Group', modified_at = SYSUTCDATETIME()
-WHERE customer_id = 1;
+-- A customer-only update: no order row changes, but all six of customer 1's
+-- orders must reach Snowflake with the new name (order 3868359 is the one to watch)
+UPDATE tpch.customer
+SET customer_name = N'Customer 1 renamed', modified_at = SYSUTCDATETIME()
+WHERE cust_key = 1;
 GO
 
 -- -----------------------------------------------------------------------------
 -- View flow
 -- -----------------------------------------------------------------------------
-INSERT INTO sales.products (product_id, product_name, category, list_price)
-VALUES (4, 'Sprocket', 'Hardware', 4.75);
+INSERT INTO tpch.part (part_key, part_name, brand, part_type, retail_price)
+VALUES (201, N'demo new part', N'Brand#11', N'STANDARD POLISHED TIN', 99.99);
 
-UPDATE sales.products
-SET list_price = 26.00, modified_at = SYSUTCDATETIME()
-WHERE product_id = 2;
+UPDATE tpch.part
+SET retail_price = retail_price + 100, modified_at = SYSUTCDATETIME()
+WHERE part_key = 2;
 
 -- Soft delete: shows up as is_active = 0
-UPDATE sales.products
+UPDATE tpch.part
 SET discontinued = 1, modified_at = SYSUTCDATETIME()
-WHERE product_id = 3;
+WHERE part_key = 3;
 GO
 
 -- -----------------------------------------------------------------------------
 -- Keyless reload flow: no key, no watermark. The next reload replaces the
 -- whole Snowflake copy, so the delete disappears and the duplicate appears.
 -- -----------------------------------------------------------------------------
-INSERT INTO sales.fx_rates (currency_pair, rate_date, rate)
-VALUES ('GBPUSD', '2026-11-04', 1.264400),
-       ('GBPUSD', '2026-11-04', 1.264400);  -- an exact duplicate row
+-- A line for the new order, and an exact duplicate of an existing line
+INSERT INTO tpch.lineitem (order_key, line_number, part_key, quantity, extended_price, discount, ship_date)
+VALUES (9000001, 1, 201, 12.00, 1199.88, 0.00, '1998-08-05');
+INSERT INTO tpch.lineitem (order_key, line_number, part_key, quantity, extended_price, discount, ship_date)
+SELECT TOP 1 order_key, line_number, part_key, quantity, extended_price, discount, ship_date
+FROM tpch.lineitem WHERE order_key = 454791 AND line_number = 1;
 
-DELETE FROM sales.fx_rates
-WHERE currency_pair = 'USDJPY' AND rate_date = '2026-11-02';
+DELETE FROM tpch.lineitem
+WHERE order_key = 4273923 AND line_number = 2;
 
-UPDATE sales.fx_rates
-SET rate = 1.080100
-WHERE currency_pair = 'EURUSD' AND rate_date = '2026-11-03';
+UPDATE tpch.lineitem
+SET quantity = quantity + 1
+WHERE order_key = 3868359 AND line_number = 1;
 GO

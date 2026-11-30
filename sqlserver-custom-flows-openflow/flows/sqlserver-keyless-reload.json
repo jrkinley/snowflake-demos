@@ -1,7 +1,7 @@
 {
   "flowContents": {
-    "identifier": "35ee113b-95ad-318d-a623-e431966cd424",
-    "instanceIdentifier": "1e2c50d7-01a2-1000-0000-00004328fd39",
+    "identifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+    "instanceIdentifier": "2bd8aeba-01a2-1000-ffff-ffffdcd32aa7",
     "name": "sqlserver-keyless-reload",
     "comments": "",
     "position": {
@@ -13,7 +13,7 @@
     "processors": [
       {
         "identifier": "2578f690-49c8-3f71-b5eb-51eba1809021",
-        "instanceIdentifier": "1e2c5ca7-01a2-1000-ffff-ffff8ba1d2c1",
+        "instanceIdentifier": "6d3d5eb1-2204-3e31-a165-9cbc48b3d783",
         "name": "Set Failure Reason SOURCE_READ_FAILED",
         "comments": "",
         "position": {
@@ -86,11 +86,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "b8821d73-91ee-36e5-996e-60237819d7d8",
-        "instanceIdentifier": "1e2c5d8e-01a2-1000-ffff-fffff0c560e2",
+        "instanceIdentifier": "4f87888e-133a-3b7c-8315-3b62695f9ef0",
         "name": "Set Failure Reason RECORD_UPDATE_FAILED",
         "comments": "",
         "position": {
@@ -163,11 +163,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "9c52266a-3fe0-314e-aad2-cbbabe40a21d",
-        "instanceIdentifier": "1e2c59cc-01a2-1000-0000-00001f9933d8",
+        "instanceIdentifier": "ec25661d-d335-3eb2-9ec7-0d345e4dfb24",
         "name": "Add Load ID and Snowflake Columns",
         "comments": "",
         "position": {
@@ -256,88 +256,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
-      },
-      {
-        "identifier": "e2658d57-00a3-303c-a3ed-c169011a28ac",
-        "instanceIdentifier": "1e2c592a-01a2-1000-0000-00005d314d2a",
-        "name": "Assign Load ID",
-        "comments": "",
-        "position": {
-          "x": 0.0,
-          "y": 200.0
-        },
-        "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
-        "bundle": {
-          "group": "org.apache.nifi",
-          "artifact": "nifi-update-attribute-nar",
-          "version": "2026.11.19.8"
-        },
-        "properties": {
-          "Delete Attributes Expression": null,
-          "load.id": "${UUID()}",
-          "Store State": "Do not store state",
-          "Cache Value Lookup Cache Size": "100",
-          "Stateful Variables Initial Value": null
-        },
-        "propertyDescriptors": {
-          "Delete Attributes Expression": {
-            "name": "Delete Attributes Expression",
-            "displayName": "Delete Attributes Expression",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "load.id": {
-            "name": "load.id",
-            "displayName": "load.id",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": true
-          },
-          "Store State": {
-            "name": "Store State",
-            "displayName": "Store State",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "Cache Value Lookup Cache Size": {
-            "name": "Cache Value Lookup Cache Size",
-            "displayName": "Cache Value Lookup Cache Size",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "Stateful Variables Initial Value": {
-            "name": "Stateful Variables Initial Value",
-            "displayName": "Stateful Variables Initial Value",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          }
-        },
-        "style": {},
-        "schedulingPeriod": "0 sec",
-        "schedulingStrategy": "TIMER_DRIVEN",
-        "executionNode": "ALL",
-        "penaltyDuration": "30 sec",
-        "yieldDuration": "1 sec",
-        "bulletinLevel": "WARN",
-        "runDurationMillis": 25,
-        "concurrentlySchedulableTaskCount": 1,
-        "autoTerminatedRelationships": [],
-        "scheduledState": "ENABLED",
-        "retryCount": 10,
-        "retriedRelationships": [],
-        "backoffMechanism": "PENALIZE_FLOWFILE",
-        "maxBackoffPeriod": "10 mins",
-        "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "94c0ac7c-52a3-30c1-b91d-087805350979",
-        "instanceIdentifier": "1e2c5f74-01a2-1000-ffff-ffffd9543677",
+        "instanceIdentifier": "0fbd8335-086b-3833-8067-213eef0c48a2",
         "name": "Set Failure Reason INVALID_ROWS",
         "comments": "",
         "position": {
@@ -410,11 +333,88 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
+      },
+      {
+        "identifier": "e2658d57-00a3-303c-a3ed-c169011a28ac",
+        "instanceIdentifier": "42784380-f111-3b37-9edf-a09f4fd0988a",
+        "name": "Assign Load ID",
+        "comments": "",
+        "position": {
+          "x": 0.0,
+          "y": 200.0
+        },
+        "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
+        "bundle": {
+          "group": "org.apache.nifi",
+          "artifact": "nifi-update-attribute-nar",
+          "version": "2026.11.19.8"
+        },
+        "properties": {
+          "Delete Attributes Expression": null,
+          "load.id": "${UUID()}",
+          "Store State": "Do not store state",
+          "Cache Value Lookup Cache Size": "100",
+          "Stateful Variables Initial Value": null
+        },
+        "propertyDescriptors": {
+          "Delete Attributes Expression": {
+            "name": "Delete Attributes Expression",
+            "displayName": "Delete Attributes Expression",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "load.id": {
+            "name": "load.id",
+            "displayName": "load.id",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": true
+          },
+          "Store State": {
+            "name": "Store State",
+            "displayName": "Store State",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "Cache Value Lookup Cache Size": {
+            "name": "Cache Value Lookup Cache Size",
+            "displayName": "Cache Value Lookup Cache Size",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "Stateful Variables Initial Value": {
+            "name": "Stateful Variables Initial Value",
+            "displayName": "Stateful Variables Initial Value",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          }
+        },
+        "style": {},
+        "schedulingPeriod": "0 sec",
+        "schedulingStrategy": "TIMER_DRIVEN",
+        "executionNode": "ALL",
+        "penaltyDuration": "30 sec",
+        "yieldDuration": "1 sec",
+        "bulletinLevel": "WARN",
+        "runDurationMillis": 25,
+        "concurrentlySchedulableTaskCount": 1,
+        "autoTerminatedRelationships": [],
+        "scheduledState": "ENABLED",
+        "retryCount": 10,
+        "retriedRelationships": [],
+        "backoffMechanism": "PENALIZE_FLOWFILE",
+        "maxBackoffPeriod": "10 mins",
+        "componentType": "PROCESSOR",
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "818925dd-61eb-3c6f-8f3e-92e4a5e413b7",
-        "instanceIdentifier": "1e2c5979-01a2-1000-ffff-ffffb93b8a93",
+        "instanceIdentifier": "6bdb8479-ecf5-3925-ad8d-08019e87b57c",
         "name": "Read Whole Table",
         "comments": "",
         "position": {
@@ -559,11 +559,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "c233e9ef-fff6-3edf-b0cc-00a2801fc125",
-        "instanceIdentifier": "1e2c5a2e-01a2-1000-ffff-ffffa6a4bc06",
+        "instanceIdentifier": "d03755f0-7de1-314a-87d4-375fb2450a7a",
         "name": "Upload Rows via Snowpipe Streaming 2",
         "comments": "",
         "position": {
@@ -804,11 +804,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "31f87eb3-c377-349b-8f25-dfb6c576fc72",
-        "instanceIdentifier": "1e2c6071-01a2-1000-0000-0000621ce822",
+        "instanceIdentifier": "77cc8a8c-62d9-346b-8658-3be5301e0113",
         "name": "Set Failure Reason CONTROL_ROW_FAILED",
         "comments": "",
         "position": {
@@ -881,88 +881,11 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
-      },
-      {
-        "identifier": "b1e27217-b214-33b9-9717-f51e28d85a9f",
-        "instanceIdentifier": "1e2c5e88-01a2-1000-ffff-ffffa6ddd43c",
-        "name": "Set Failure Reason SNOWPIPE2_UPLOAD_FAILED",
-        "comments": "",
-        "position": {
-          "x": 1210.0,
-          "y": 1150.0
-        },
-        "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
-        "bundle": {
-          "group": "org.apache.nifi",
-          "artifact": "nifi-update-attribute-nar",
-          "version": "2026.11.19.8"
-        },
-        "properties": {
-          "Delete Attributes Expression": null,
-          "Store State": "Do not store state",
-          "failure.reason": "SNOWPIPE2_UPLOAD_FAILED",
-          "Cache Value Lookup Cache Size": "100",
-          "Stateful Variables Initial Value": null
-        },
-        "propertyDescriptors": {
-          "Delete Attributes Expression": {
-            "name": "Delete Attributes Expression",
-            "displayName": "Delete Attributes Expression",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "Store State": {
-            "name": "Store State",
-            "displayName": "Store State",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "failure.reason": {
-            "name": "failure.reason",
-            "displayName": "failure.reason",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": true
-          },
-          "Cache Value Lookup Cache Size": {
-            "name": "Cache Value Lookup Cache Size",
-            "displayName": "Cache Value Lookup Cache Size",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          },
-          "Stateful Variables Initial Value": {
-            "name": "Stateful Variables Initial Value",
-            "displayName": "Stateful Variables Initial Value",
-            "identifiesControllerService": false,
-            "sensitive": false,
-            "dynamic": false
-          }
-        },
-        "style": {},
-        "schedulingPeriod": "0 sec",
-        "schedulingStrategy": "TIMER_DRIVEN",
-        "executionNode": "ALL",
-        "penaltyDuration": "30 sec",
-        "yieldDuration": "1 sec",
-        "bulletinLevel": "WARN",
-        "runDurationMillis": 25,
-        "concurrentlySchedulableTaskCount": 1,
-        "autoTerminatedRelationships": [],
-        "scheduledState": "ENABLED",
-        "retryCount": 10,
-        "retriedRelationships": [],
-        "backoffMechanism": "PENALIZE_FLOWFILE",
-        "maxBackoffPeriod": "10 mins",
-        "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "fe321618-779a-3657-a3d2-da44fea2167b",
-        "instanceIdentifier": "1e2c5a88-01a2-1000-0000-00000b29fa9d",
+        "instanceIdentifier": "aaa11ad0-1901-343f-b20c-12dbb189c4c0",
         "name": "Record Completed Load",
         "comments": "",
         "position": {
@@ -1045,11 +968,88 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
+      },
+      {
+        "identifier": "b1e27217-b214-33b9-9717-f51e28d85a9f",
+        "instanceIdentifier": "21e34f38-c2ae-397d-a6d8-7650549c24c1",
+        "name": "Set Failure Reason SNOWPIPE2_UPLOAD_FAILED",
+        "comments": "",
+        "position": {
+          "x": 1210.0,
+          "y": 1150.0
+        },
+        "type": "org.apache.nifi.processors.attributes.UpdateAttribute",
+        "bundle": {
+          "group": "org.apache.nifi",
+          "artifact": "nifi-update-attribute-nar",
+          "version": "2026.11.19.8"
+        },
+        "properties": {
+          "Delete Attributes Expression": null,
+          "Store State": "Do not store state",
+          "failure.reason": "SNOWPIPE2_UPLOAD_FAILED",
+          "Cache Value Lookup Cache Size": "100",
+          "Stateful Variables Initial Value": null
+        },
+        "propertyDescriptors": {
+          "Delete Attributes Expression": {
+            "name": "Delete Attributes Expression",
+            "displayName": "Delete Attributes Expression",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "Store State": {
+            "name": "Store State",
+            "displayName": "Store State",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "failure.reason": {
+            "name": "failure.reason",
+            "displayName": "failure.reason",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": true
+          },
+          "Cache Value Lookup Cache Size": {
+            "name": "Cache Value Lookup Cache Size",
+            "displayName": "Cache Value Lookup Cache Size",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          },
+          "Stateful Variables Initial Value": {
+            "name": "Stateful Variables Initial Value",
+            "displayName": "Stateful Variables Initial Value",
+            "identifiesControllerService": false,
+            "sensitive": false,
+            "dynamic": false
+          }
+        },
+        "style": {},
+        "schedulingPeriod": "0 sec",
+        "schedulingStrategy": "TIMER_DRIVEN",
+        "executionNode": "ALL",
+        "penaltyDuration": "30 sec",
+        "yieldDuration": "1 sec",
+        "bulletinLevel": "WARN",
+        "runDurationMillis": 25,
+        "concurrentlySchedulableTaskCount": 1,
+        "autoTerminatedRelationships": [],
+        "scheduledState": "ENABLED",
+        "retryCount": 10,
+        "retriedRelationships": [],
+        "backoffMechanism": "PENALIZE_FLOWFILE",
+        "maxBackoffPeriod": "10 mins",
+        "componentType": "PROCESSOR",
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "6ce88380-eafe-3bdb-811f-fbb8d68cfd24",
-        "instanceIdentifier": "1e2c58d3-01a2-1000-0000-000044e35fe5",
+        "instanceIdentifier": "da79f687-1be5-39c8-8e88-8a1f5f8a0e23",
         "name": "Start Reload",
         "comments": "",
         "position": {
@@ -1138,7 +1138,7 @@
         "backoffMechanism": "PENALIZE_FLOWFILE",
         "maxBackoffPeriod": "10 mins",
         "componentType": "PROCESSOR",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       }
     ],
     "inputPorts": [],
@@ -1146,22 +1146,22 @@
     "connections": [
       {
         "identifier": "89f17132-3cda-37d7-b0ea-e2a00e89eef8",
-        "instanceIdentifier": "1e2c5d41-01a2-1000-ffff-ffffb805da58",
+        "instanceIdentifier": "3519ad32-a8bd-3baa-a80b-0099ce2f8104",
         "source": {
           "id": "2578f690-49c8-3f71-b5eb-51eba1809021",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason SOURCE_READ_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c5ca7-01a2-1000-ffff-ffff8ba1d2c1"
+          "instanceIdentifier": "6d3d5eb1-2204-3e31-a165-9cbc48b3d783"
         },
         "destination": {
           "id": "da21affa-905a-3c71-b409-443212b95bad",
           "type": "FUNNEL",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Funnel",
           "comments": "",
-          "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd"
+          "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1176,26 +1176,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "375c37be-0fda-3143-b4dd-48d5e8f191e1",
-        "instanceIdentifier": "1e2c5f2d-01a2-1000-ffff-fffff952dd0a",
+        "instanceIdentifier": "fc4e024c-84fa-36a2-800e-3be40735b015",
         "source": {
           "id": "b1e27217-b214-33b9-9717-f51e28d85a9f",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason SNOWPIPE2_UPLOAD_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c5e88-01a2-1000-ffff-ffffa6ddd43c"
+          "instanceIdentifier": "21e34f38-c2ae-397d-a6d8-7650549c24c1"
         },
         "destination": {
           "id": "da21affa-905a-3c71-b409-443212b95bad",
           "type": "FUNNEL",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Funnel",
           "comments": "",
-          "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd"
+          "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1210,26 +1210,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "12a58180-dcf0-368a-af07-dad1de02e661",
-        "instanceIdentifier": "1e2c5c0a-01a2-1000-ffff-ffffe6647f03",
+        "instanceIdentifier": "feb9dbac-410c-3b7d-bbb1-183d3af01831",
         "source": {
           "id": "c233e9ef-fff6-3edf-b0cc-00a2801fc125",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Upload Rows via Snowpipe Streaming 2",
           "comments": "",
-          "instanceIdentifier": "1e2c5a2e-01a2-1000-ffff-ffffa6a4bc06"
+          "instanceIdentifier": "d03755f0-7de1-314a-87d4-375fb2450a7a"
         },
         "destination": {
           "id": "fe321618-779a-3657-a3d2-da44fea2167b",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Record Completed Load",
           "comments": "",
-          "instanceIdentifier": "1e2c5a88-01a2-1000-0000-00000b29fa9d"
+          "instanceIdentifier": "aaa11ad0-1901-343f-b20c-12dbb189c4c0"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1245,26 +1245,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "6989c441-0c13-3b8e-a82c-9a62219454ea",
-        "instanceIdentifier": "1e2c60c5-01a2-1000-ffff-ffff90c85c1f",
+        "instanceIdentifier": "144a0f69-cc10-30df-8f7e-0c9c6388b1b9",
         "source": {
           "id": "fe321618-779a-3657-a3d2-da44fea2167b",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Record Completed Load",
           "comments": "",
-          "instanceIdentifier": "1e2c5a88-01a2-1000-0000-00000b29fa9d"
+          "instanceIdentifier": "aaa11ad0-1901-343f-b20c-12dbb189c4c0"
         },
         "destination": {
           "id": "31f87eb3-c377-349b-8f25-dfb6c576fc72",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason CONTROL_ROW_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c6071-01a2-1000-0000-0000621ce822"
+          "instanceIdentifier": "77cc8a8c-62d9-346b-8658-3be5301e0113"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1279,26 +1279,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "7b6e7910-87ee-3f6c-9f5f-e850057a6f54",
-        "instanceIdentifier": "1e2c5fd6-01a2-1000-0000-000073794ea3",
+        "instanceIdentifier": "d82805d7-7280-3a05-8718-c04749a46fdc",
         "source": {
           "id": "c233e9ef-fff6-3edf-b0cc-00a2801fc125",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Upload Rows via Snowpipe Streaming 2",
           "comments": "",
-          "instanceIdentifier": "1e2c5a2e-01a2-1000-ffff-ffffa6a4bc06"
+          "instanceIdentifier": "d03755f0-7de1-314a-87d4-375fb2450a7a"
         },
         "destination": {
           "id": "94c0ac7c-52a3-30c1-b91d-087805350979",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason INVALID_ROWS",
           "comments": "",
-          "instanceIdentifier": "1e2c5f74-01a2-1000-ffff-ffffd9543677"
+          "instanceIdentifier": "0fbd8335-086b-3833-8067-213eef0c48a2"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1313,26 +1313,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "d9ebb918-5586-3744-8614-e3e3c5f7a494",
-        "instanceIdentifier": "1e2c610c-01a2-1000-ffff-ffffe855e941",
+        "instanceIdentifier": "388cde05-1ab0-33d8-a2ca-4b50c3ef9c18",
         "source": {
           "id": "31f87eb3-c377-349b-8f25-dfb6c576fc72",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason CONTROL_ROW_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c6071-01a2-1000-0000-0000621ce822"
+          "instanceIdentifier": "77cc8a8c-62d9-346b-8658-3be5301e0113"
         },
         "destination": {
           "id": "da21affa-905a-3c71-b409-443212b95bad",
           "type": "FUNNEL",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Funnel",
           "comments": "",
-          "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd"
+          "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1347,26 +1347,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "e4b4c1cb-ecb7-3499-a03f-b4b6164da147",
-        "instanceIdentifier": "1e2c5eda-01a2-1000-ffff-fffffd08da24",
+        "instanceIdentifier": "9334a303-a5b1-34cb-b1d3-aedb89161d48",
         "source": {
           "id": "c233e9ef-fff6-3edf-b0cc-00a2801fc125",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Upload Rows via Snowpipe Streaming 2",
           "comments": "",
-          "instanceIdentifier": "1e2c5a2e-01a2-1000-ffff-ffffa6a4bc06"
+          "instanceIdentifier": "d03755f0-7de1-314a-87d4-375fb2450a7a"
         },
         "destination": {
           "id": "b1e27217-b214-33b9-9717-f51e28d85a9f",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason SNOWPIPE2_UPLOAD_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c5e88-01a2-1000-ffff-ffffa6ddd43c"
+          "instanceIdentifier": "21e34f38-c2ae-397d-a6d8-7650549c24c1"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1381,60 +1381,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
-      },
-      {
-        "identifier": "6da526db-c5b4-3e17-996d-ee03ac4619b7",
-        "instanceIdentifier": "1e2c5cf9-01a2-1000-ffff-ffff981f1d9a",
-        "source": {
-          "id": "818925dd-61eb-3c6f-8f3e-92e4a5e413b7",
-          "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
-          "name": "Read Whole Table",
-          "comments": "",
-          "instanceIdentifier": "1e2c5979-01a2-1000-ffff-ffffb93b8a93"
-        },
-        "destination": {
-          "id": "2578f690-49c8-3f71-b5eb-51eba1809021",
-          "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
-          "name": "Set Failure Reason SOURCE_READ_FAILED",
-          "comments": "",
-          "instanceIdentifier": "1e2c5ca7-01a2-1000-ffff-ffff8ba1d2c1"
-        },
-        "labelIndex": 1,
-        "zIndex": 0,
-        "selectedRelationships": [
-          "failure"
-        ],
-        "backPressureObjectThreshold": 10000,
-        "backPressureDataSizeThreshold": "1 GB",
-        "flowFileExpiration": "0 sec",
-        "prioritizers": [],
-        "bends": [],
-        "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
-        "loadBalanceCompression": "DO_NOT_COMPRESS",
-        "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "33b9daed-4e10-3fe5-aca9-1fdad5c85b5f",
-        "instanceIdentifier": "1e2c5bc1-01a2-1000-0000-00006608863c",
+        "instanceIdentifier": "253a73bf-f833-35a7-91f6-5680c2caf941",
         "source": {
           "id": "9c52266a-3fe0-314e-aad2-cbbabe40a21d",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Add Load ID and Snowflake Columns",
           "comments": "",
-          "instanceIdentifier": "1e2c59cc-01a2-1000-0000-00001f9933d8"
+          "instanceIdentifier": "ec25661d-d335-3eb2-9ec7-0d345e4dfb24"
         },
         "destination": {
           "id": "c233e9ef-fff6-3edf-b0cc-00a2801fc125",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Upload Rows via Snowpipe Streaming 2",
           "comments": "",
-          "instanceIdentifier": "1e2c5a2e-01a2-1000-ffff-ffffa6a4bc06"
+          "instanceIdentifier": "d03755f0-7de1-314a-87d4-375fb2450a7a"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1449,60 +1415,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
-        "identifier": "c71985c9-99c6-3e52-9328-a110cd1cb499",
-        "instanceIdentifier": "1e2c5b2b-01a2-1000-ffff-ffffc8eccd90",
+        "identifier": "6da526db-c5b4-3e17-996d-ee03ac4619b7",
+        "instanceIdentifier": "17f88a42-ba2f-325a-896d-41ac579e7d85",
         "source": {
-          "id": "e2658d57-00a3-303c-a3ed-c169011a28ac",
-          "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
-          "name": "Assign Load ID",
-          "comments": "",
-          "instanceIdentifier": "1e2c592a-01a2-1000-0000-00005d314d2a"
-        },
-        "destination": {
           "id": "818925dd-61eb-3c6f-8f3e-92e4a5e413b7",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Read Whole Table",
           "comments": "",
-          "instanceIdentifier": "1e2c5979-01a2-1000-ffff-ffffb93b8a93"
-        },
-        "labelIndex": 1,
-        "zIndex": 0,
-        "selectedRelationships": [
-          "success"
-        ],
-        "backPressureObjectThreshold": 10000,
-        "backPressureDataSizeThreshold": "1 GB",
-        "flowFileExpiration": "0 sec",
-        "prioritizers": [],
-        "bends": [],
-        "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
-        "loadBalanceCompression": "DO_NOT_COMPRESS",
-        "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
-      },
-      {
-        "identifier": "4f2bbf4d-d6a7-3554-8a16-ab3e86141ad6",
-        "instanceIdentifier": "1e2c5ded-01a2-1000-0000-0000273f89bb",
-        "source": {
-          "id": "9c52266a-3fe0-314e-aad2-cbbabe40a21d",
-          "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
-          "name": "Add Load ID and Snowflake Columns",
-          "comments": "",
-          "instanceIdentifier": "1e2c59cc-01a2-1000-0000-00001f9933d8"
+          "instanceIdentifier": "6bdb8479-ecf5-3925-ad8d-08019e87b57c"
         },
         "destination": {
-          "id": "b8821d73-91ee-36e5-996e-60237819d7d8",
+          "id": "2578f690-49c8-3f71-b5eb-51eba1809021",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
-          "name": "Set Failure Reason RECORD_UPDATE_FAILED",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+          "name": "Set Failure Reason SOURCE_READ_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c5d8e-01a2-1000-ffff-fffff0c560e2"
+          "instanceIdentifier": "6d3d5eb1-2204-3e31-a165-9cbc48b3d783"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1517,26 +1449,60 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
+      },
+      {
+        "identifier": "c71985c9-99c6-3e52-9328-a110cd1cb499",
+        "instanceIdentifier": "f11f55db-5213-380e-8911-0e867dd2229d",
+        "source": {
+          "id": "e2658d57-00a3-303c-a3ed-c169011a28ac",
+          "type": "PROCESSOR",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+          "name": "Assign Load ID",
+          "comments": "",
+          "instanceIdentifier": "42784380-f111-3b37-9edf-a09f4fd0988a"
+        },
+        "destination": {
+          "id": "818925dd-61eb-3c6f-8f3e-92e4a5e413b7",
+          "type": "PROCESSOR",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+          "name": "Read Whole Table",
+          "comments": "",
+          "instanceIdentifier": "6bdb8479-ecf5-3925-ad8d-08019e87b57c"
+        },
+        "labelIndex": 1,
+        "zIndex": 0,
+        "selectedRelationships": [
+          "success"
+        ],
+        "backPressureObjectThreshold": 10000,
+        "backPressureDataSizeThreshold": "1 GB",
+        "flowFileExpiration": "0 sec",
+        "prioritizers": [],
+        "bends": [],
+        "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
+        "loadBalanceCompression": "DO_NOT_COMPRESS",
+        "componentType": "CONNECTION",
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "4298afbd-460d-3f72-a4c0-236735f408ca",
-        "instanceIdentifier": "1e2c5e35-01a2-1000-0000-000059643455",
+        "instanceIdentifier": "4fddffb8-fcef-3526-8b3b-1afd55c563a2",
         "source": {
           "id": "b8821d73-91ee-36e5-996e-60237819d7d8",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason RECORD_UPDATE_FAILED",
           "comments": "",
-          "instanceIdentifier": "1e2c5d8e-01a2-1000-ffff-fffff0c560e2"
+          "instanceIdentifier": "4f87888e-133a-3b7c-8315-3b62695f9ef0"
         },
         "destination": {
           "id": "da21affa-905a-3c71-b409-443212b95bad",
           "type": "FUNNEL",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Funnel",
           "comments": "",
-          "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd"
+          "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1551,26 +1517,60 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
+      },
+      {
+        "identifier": "4f2bbf4d-d6a7-3554-8a16-ab3e86141ad6",
+        "instanceIdentifier": "03ccc63a-20dc-37e8-8fec-2f18edc5f570",
+        "source": {
+          "id": "9c52266a-3fe0-314e-aad2-cbbabe40a21d",
+          "type": "PROCESSOR",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+          "name": "Add Load ID and Snowflake Columns",
+          "comments": "",
+          "instanceIdentifier": "ec25661d-d335-3eb2-9ec7-0d345e4dfb24"
+        },
+        "destination": {
+          "id": "b8821d73-91ee-36e5-996e-60237819d7d8",
+          "type": "PROCESSOR",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
+          "name": "Set Failure Reason RECORD_UPDATE_FAILED",
+          "comments": "",
+          "instanceIdentifier": "4f87888e-133a-3b7c-8315-3b62695f9ef0"
+        },
+        "labelIndex": 1,
+        "zIndex": 0,
+        "selectedRelationships": [
+          "failure"
+        ],
+        "backPressureObjectThreshold": 10000,
+        "backPressureDataSizeThreshold": "1 GB",
+        "flowFileExpiration": "0 sec",
+        "prioritizers": [],
+        "bends": [],
+        "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
+        "loadBalanceCompression": "DO_NOT_COMPRESS",
+        "componentType": "CONNECTION",
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "305d4775-eeb4-3b33-887f-473b50259c90",
-        "instanceIdentifier": "1e2c6027-01a2-1000-ffff-ffffb947329e",
+        "instanceIdentifier": "b6da77c9-75f6-313a-86dd-c1387f9e243e",
         "source": {
           "id": "94c0ac7c-52a3-30c1-b91d-087805350979",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Set Failure Reason INVALID_ROWS",
           "comments": "",
-          "instanceIdentifier": "1e2c5f74-01a2-1000-ffff-ffffd9543677"
+          "instanceIdentifier": "0fbd8335-086b-3833-8067-213eef0c48a2"
         },
         "destination": {
           "id": "da21affa-905a-3c71-b409-443212b95bad",
           "type": "FUNNEL",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Funnel",
           "comments": "",
-          "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd"
+          "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1585,26 +1585,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "cdc645fc-6094-35fc-9a71-932eaca9a679",
-        "instanceIdentifier": "1e2c5b74-01a2-1000-0000-000049135788",
+        "instanceIdentifier": "73897b2d-db96-308c-86e8-d141792953e3",
         "source": {
           "id": "818925dd-61eb-3c6f-8f3e-92e4a5e413b7",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Read Whole Table",
           "comments": "",
-          "instanceIdentifier": "1e2c5979-01a2-1000-ffff-ffffb93b8a93"
+          "instanceIdentifier": "6bdb8479-ecf5-3925-ad8d-08019e87b57c"
         },
         "destination": {
           "id": "9c52266a-3fe0-314e-aad2-cbbabe40a21d",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Add Load ID and Snowflake Columns",
           "comments": "",
-          "instanceIdentifier": "1e2c59cc-01a2-1000-0000-00001f9933d8"
+          "instanceIdentifier": "ec25661d-d335-3eb2-9ec7-0d345e4dfb24"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1619,26 +1619,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "fcc7bc9e-d1ff-384c-bb74-0073e348f107",
-        "instanceIdentifier": "1e2c5add-01a2-1000-ffff-ffffe6c2ffab",
+        "instanceIdentifier": "85c53acc-3301-3e93-bde2-be2a67628c50",
         "source": {
           "id": "6ce88380-eafe-3bdb-811f-fbb8d68cfd24",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Start Reload",
           "comments": "",
-          "instanceIdentifier": "1e2c58d3-01a2-1000-0000-000044e35fe5"
+          "instanceIdentifier": "da79f687-1be5-39c8-8e88-8a1f5f8a0e23"
         },
         "destination": {
           "id": "e2658d57-00a3-303c-a3ed-c169011a28ac",
           "type": "PROCESSOR",
-          "groupId": "35ee113b-95ad-318d-a623-e431966cd424",
+          "groupId": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960",
           "name": "Assign Load ID",
           "comments": "",
-          "instanceIdentifier": "1e2c592a-01a2-1000-0000-00005d314d2a"
+          "instanceIdentifier": "42784380-f111-3b37-9edf-a09f4fd0988a"
         },
         "labelIndex": 1,
         "zIndex": 0,
@@ -1653,26 +1653,26 @@
         "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
         "loadBalanceCompression": "DO_NOT_COMPRESS",
         "componentType": "CONNECTION",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       }
     ],
     "labels": [],
     "funnels": [
       {
         "identifier": "da21affa-905a-3c71-b409-443212b95bad",
-        "instanceIdentifier": "1e2c5c5a-01a2-1000-0000-000039f909cd",
+        "instanceIdentifier": "b70fbef3-e6b2-3016-9aa1-5222019fe55f",
         "position": {
           "x": 1300.0,
           "y": 1300.0
         },
         "componentType": "FUNNEL",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       }
     ],
     "controllerServices": [
       {
         "identifier": "34aba483-c533-3571-a69e-115b11b5b858",
-        "instanceIdentifier": "1e2c5615-01a2-1000-ffff-ffffde61ec2e",
+        "instanceIdentifier": "76b2b272-6f1f-3964-965e-07913299a893",
         "name": "JSON Reader",
         "comments": "",
         "type": "org.apache.nifi.json.JsonTreeReader",
@@ -1826,11 +1826,11 @@
         "scheduledState": "DISABLED",
         "bulletinLevel": "WARN",
         "componentType": "CONTROLLER_SERVICE",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "05a2a301-b639-3182-9f0f-2c0715988447",
-        "instanceIdentifier": "1e2c57ee-01a2-1000-ffff-ffff963253db",
+        "instanceIdentifier": "d48164a4-8258-3657-8afb-3594c328666a",
         "name": "Snowflake Connection",
         "comments": "",
         "type": "com.snowflake.openflow.runtime.services.snowflake.SnowflakeConnectionService",
@@ -1975,11 +1975,11 @@
         "scheduledState": "DISABLED",
         "bulletinLevel": "WARN",
         "componentType": "CONTROLLER_SERVICE",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "e73a1863-40fb-36bb-a1d1-a14add1511f9",
-        "instanceIdentifier": "1e2c54d7-01a2-1000-ffff-fffff7237df2",
+        "instanceIdentifier": "d84ea32e-3fdc-3ac2-a1ee-3b08f7d45be3",
         "name": "JSON Writer",
         "comments": "",
         "type": "org.apache.nifi.json.JsonRecordSetWriter",
@@ -2173,11 +2173,11 @@
         "scheduledState": "DISABLED",
         "bulletinLevel": "WARN",
         "componentType": "CONTROLLER_SERVICE",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "85550ecc-4b11-34c4-8559-567a937218c2",
-        "instanceIdentifier": "1e2c5704-01a2-1000-ffff-ffffe9eaa754",
+        "instanceIdentifier": "e5ecb6be-c59a-3ddd-b317-4db652900635",
         "name": "Web Client",
         "comments": "",
         "type": "org.apache.nifi.web.client.provider.service.StandardWebClientServiceProvider",
@@ -2259,11 +2259,11 @@
         "scheduledState": "DISABLED",
         "bulletinLevel": "WARN",
         "componentType": "CONTROLLER_SERVICE",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       },
       {
         "identifier": "57a3bb3b-9853-3e19-93ae-bb561607e349",
-        "instanceIdentifier": "1e2c53d4-01a2-1000-0000-000047f26099",
+        "instanceIdentifier": "40e35731-7afa-3fac-a0f3-ab73be1c9fc3",
         "name": "SQLServer Connection Pool",
         "comments": "",
         "type": "org.apache.nifi.dbcp.DBCPConnectionPool",
@@ -2312,9 +2312,9 @@
             "resourceDefinition": {
               "cardinality": "MULTIPLE",
               "resourceTypes": [
-                "FILE",
                 "DIRECTORY",
-                "URL"
+                "URL",
+                "FILE"
               ]
             }
           },
@@ -2465,7 +2465,7 @@
         "scheduledState": "DISABLED",
         "bulletinLevel": "WARN",
         "componentType": "CONTROLLER_SERVICE",
-        "groupIdentifier": "35ee113b-95ad-318d-a623-e431966cd424"
+        "groupIdentifier": "6bb0dd4b-b1b0-3b08-a39e-b14470eff960"
       }
     ],
     "parameterContextName": "Keyless Ingestion Parameters",
@@ -2535,21 +2535,21 @@
           "description": "SQL Server table or view (schema.name) with no usable key",
           "sensitive": false,
           "provided": false,
-          "value": "sales.fx_rates"
+          "value": "tpch.lineitem"
         },
         {
           "name": "Control Table",
           "description": "One row per completed reload: LOAD_ID and ROW_COUNT",
           "sensitive": false,
           "provided": false,
-          "value": "FX_RATES_LOADS"
+          "value": "LINEITEM_LOADS"
         },
         {
           "name": "Destination Table",
           "description": "Append-only landing table; every reload lands here tagged with LOAD_ID",
           "sensitive": false,
           "provided": false,
-          "value": "FX_RATES_LANDING"
+          "value": "LINEITEM_LANDING"
         }
       ],
       "inheritedParameterContexts": [
@@ -2584,7 +2584,7 @@
           "description": "JDBC URL. Keep encrypt=true and trustServerCertificate=false.",
           "sensitive": false,
           "provided": false,
-          "value": "jdbc:sqlserver://<SQLSERVER_HOST>:1433;databaseName=SALES_DEMO;encrypt=true;trustServerCertificate=false"
+          "value": "jdbc:sqlserver://<SQLSERVER_HOST>:1433;databaseName=TPCH_DEMO;encrypt=true;trustServerCertificate=false"
         },
         {
           "name": "SQLServer Username",
